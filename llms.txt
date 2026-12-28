@@ -1,0 +1,19 @@
+# property-job-failure-visibility-job-failure-visibility-prope
+
+> Async Rust property-management jobs with queue handoff and captured failures.
+
+## What this repository proves
+
+User outcome: A compact async worker pattern that turns open maintenance requests into observable reminder jobs.
+Use case: property-job-monitoring
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: cron.create, queue.publish, errors.capture
+Runnable entry points: `src/main.rs`
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
